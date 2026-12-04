@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
+# Notebook 02 uses Keras 2 APIs (tf.keras.optimizers.legacy)
+tensorflow>=2.11,<2.16
+pydot  # for plot_model (also needs Graphviz installed on the system)

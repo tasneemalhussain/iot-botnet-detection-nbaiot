@@ -1,0 +1,22 @@
+# Dataset (download it from UCI or Kaggle; about 1.8 GB)
+data/
+*.csv
+*.rar
+*.zip
+
+# Files the notebooks write
+global_model.png
+global_model_best_weights.h5
+*.h5
+*.keras
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
